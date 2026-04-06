@@ -1,0 +1,22 @@
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# Database
+sqlalchemy==2.0.35
+pymysql==1.1.1          # MySQL driver (pure Python, no system libs needed)
+cryptography==42.0.8    # Required by PyMySQL for auth plugins
+alembic==1.13.3
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Validation / Settings
+pydantic[email]==2.9.2
+pydantic-settings==2.5.2
+
+# HTTP (used internally by FastAPI)
+python-multipart==0.0.12
+
+
